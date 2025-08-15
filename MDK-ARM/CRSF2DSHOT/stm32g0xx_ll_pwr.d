@@ -1,0 +1,12 @@
+crsf2dshot\stm32g0xx_ll_pwr.o: ../Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_ll_pwr.c
+crsf2dshot\stm32g0xx_ll_pwr.o: ../Drivers/STM32G0xx_HAL_Driver/Inc/stm32g0xx_ll_pwr.h
+crsf2dshot\stm32g0xx_ll_pwr.o: ../Drivers/CMSIS/Device/ST/STM32G0xx/Include/stm32g0xx.h
+crsf2dshot\stm32g0xx_ll_pwr.o: ../Drivers/CMSIS/Device/ST/STM32G0xx/Include/stm32g030xx.h
+crsf2dshot\stm32g0xx_ll_pwr.o: ../Drivers/CMSIS/Include/core_cm0plus.h
+crsf2dshot\stm32g0xx_ll_pwr.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+crsf2dshot\stm32g0xx_ll_pwr.o: ../Drivers/CMSIS/Include/cmsis_version.h
+crsf2dshot\stm32g0xx_ll_pwr.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+crsf2dshot\stm32g0xx_ll_pwr.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+crsf2dshot\stm32g0xx_ll_pwr.o: ../Drivers/CMSIS/Include/mpu_armv7.h
+crsf2dshot\stm32g0xx_ll_pwr.o: ../Drivers/CMSIS/Device/ST/STM32G0xx/Include/system_stm32g0xx.h
+crsf2dshot\stm32g0xx_ll_pwr.o: ../Drivers/STM32G0xx_HAL_Driver/Inc/stm32g0xx_ll_bus.h

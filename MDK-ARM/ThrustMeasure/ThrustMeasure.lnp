@@ -1,0 +1,28 @@
+--cpu Cortex-M0+
+"thrustmeasure\startup_stm32g030xx.o"
+"thrustmeasure\main.o"
+"thrustmeasure\gpio.o"
+"thrustmeasure\adc.o"
+"thrustmeasure\dma.o"
+"thrustmeasure\spi.o"
+"thrustmeasure\tim.o"
+"thrustmeasure\usart.o"
+"thrustmeasure\stm32g0xx_it.o"
+"thrustmeasure\stm32g0xx_ll_utils.o"
+"thrustmeasure\stm32g0xx_ll_exti.o"
+"thrustmeasure\stm32g0xx_ll_gpio.o"
+"thrustmeasure\stm32g0xx_ll_adc.o"
+"thrustmeasure\stm32g0xx_ll_dma.o"
+"thrustmeasure\stm32g0xx_ll_rcc.o"
+"thrustmeasure\stm32g0xx_ll_spi.o"
+"thrustmeasure\stm32g0xx_ll_pwr.o"
+"thrustmeasure\stm32g0xx_ll_tim.o"
+"thrustmeasure\stm32g0xx_ll_usart.o"
+"thrustmeasure\system_stm32g0xx.o"
+"thrustmeasure\system.o"
+"thrustmeasure\crsf.o"
+"thrustmeasure\dshot.o"
+--library_type=microlib --strict --scatter "ThrustMeasure\ThrustMeasure.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "ThrustMeasure.map" -o ThrustMeasure\ThrustMeasure.axf

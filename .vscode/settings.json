@@ -1,0 +1,33 @@
+{
+    "files.associations": {
+        "system.h": "c",
+        "core_cm0.h": "c",
+        "adc.h": "c",
+        "stm32g0xx.h": "c",
+        "stm32g0xx_ll_adc.h": "c",
+        "stm32g0xx_hal.h": "c",
+        "type_traits": "c",
+        "stdint.h": "c",
+        "stdbool.h": "c",
+        "stdlib.h": "c",
+        "string.h": "c",
+        "stdio.h": "c",
+        "stm32g0xx_it.h": "c",
+        "stddef.h": "c",
+        "usart.h": "c",
+        "stdarg.h": "c",
+        "gpio.h": "c",
+        "dma.h": "c",
+        "cstdlib": "c",
+        "main.h": "c",
+        "crsf.h": "c",
+        "spi.h": "c",
+        "math.h": "c",
+        "dshot.h": "c",
+        "limits": "c",
+        "tim.h": "c",
+        "stm32g0xx_ll_tim.h": "c",
+        "cmath": "c",
+        "cs1237.h": "c"
+    }
+}

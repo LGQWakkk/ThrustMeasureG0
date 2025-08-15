@@ -1,0 +1,13 @@
+thrustmeasure\stm32g0xx_ll_usart.o: ../Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_ll_usart.c
+thrustmeasure\stm32g0xx_ll_usart.o: ../Drivers/STM32G0xx_HAL_Driver/Inc/stm32g0xx_ll_usart.h
+thrustmeasure\stm32g0xx_ll_usart.o: ../Drivers/CMSIS/Device/ST/STM32G0xx/Include/stm32g0xx.h
+thrustmeasure\stm32g0xx_ll_usart.o: ../Drivers/CMSIS/Device/ST/STM32G0xx/Include/stm32g030xx.h
+thrustmeasure\stm32g0xx_ll_usart.o: ../Drivers/CMSIS/Include/core_cm0plus.h
+thrustmeasure\stm32g0xx_ll_usart.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+thrustmeasure\stm32g0xx_ll_usart.o: ../Drivers/CMSIS/Include/cmsis_version.h
+thrustmeasure\stm32g0xx_ll_usart.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+thrustmeasure\stm32g0xx_ll_usart.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+thrustmeasure\stm32g0xx_ll_usart.o: ../Drivers/CMSIS/Include/mpu_armv7.h
+thrustmeasure\stm32g0xx_ll_usart.o: ../Drivers/CMSIS/Device/ST/STM32G0xx/Include/system_stm32g0xx.h
+thrustmeasure\stm32g0xx_ll_usart.o: ../Drivers/STM32G0xx_HAL_Driver/Inc/stm32g0xx_ll_rcc.h
+thrustmeasure\stm32g0xx_ll_usart.o: ../Drivers/STM32G0xx_HAL_Driver/Inc/stm32g0xx_ll_bus.h
